@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- Custom Branded SVG Header Banner -->
+<!-- Header Banner (No separate file upload needed) -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:f97316&height=200&section=header&text=Md%20Altaf%20Hossen&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Backend%20%26amp%3B%20DevOps%20Engineer&descSize=18&descAlignY=62&descColor=cbd5e1" width="100%" alt="Md Altaf Hossen — Backend & DevOps Engineer" />
 
 <br />
@@ -33,7 +33,6 @@
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=altafhossen-pro&label=Profile%20Views&color=f97316&style=flat-square" alt="altafhossen-pro profile views" />
   <img src="https://img.shields.io/github/followers/altafhossen-pro?label=Followers&style=flat-square&color=0ea5e9" alt="GitHub Followers" />
   <img src="https://img.shields.io/github/stars/altafhossen-pro?label=Total%20Stars&style=flat-square&color=10b981" alt="GitHub Stars" />
 </p>
