@@ -142,12 +142,8 @@ I'm **Md Altaf Hossen**, a **Backend & DevOps Engineer** and **Cloud & Hosting I
 <div align="center">
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=altafhossen-pro&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=f97316&icon_color=38bdf8" alt="Altaf Hossen GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=altafhossen-pro&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=f97316&icon_color=38bdf8&hide=issues" alt="Altaf Hossen GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=altafhossen-pro&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=f97316&langs_count=8" alt="Top Languages" />
-</p>
-
-<p>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=altafhossen-pro&theme=tokyonight&hide_border=true&background=0d1117&ring=f97316&fire=f97316&currStreakLabel=38bdf8" alt="GitHub Streak" />
 </p>
 
 <p>
@@ -156,11 +152,7 @@ I'm **Md Altaf Hossen**, a **Backend & DevOps Engineer** and **Cloud & Hosting I
 </p>
 
 <p>
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=altafhossen-pro&theme=tokyonight" alt="Altaf Hossen Contribution Activity Graph" />
-</p>
-
-<p>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=altafhossen-pro&theme=tokyonight" alt="Summary Stats Card" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=altafhossen-pro&theme=tokyonight&hide_border=true&background=0d1117&ring=f97316&fire=f97316&currStreakLabel=38bdf8" alt="GitHub Streak" />
 </p>
 
 </div>
