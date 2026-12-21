@@ -1,122 +1,191 @@
-<h1 align="center">Hi 👋, I'm Altaf Hossen</h1>
-<h3 align="center">Full Stack Web Developer</h3>
+<div align="center">
 
-<br>
+<!-- Custom Branded SVG Header Banner -->
+<img src="./assets/header.svg" width="100%" alt="Md Altaf Hossen — Backend & DevOps Engineer" />
 
-<p align="right"> <h3>Profile Views :-</h3> <img src="https://komarev.com/ghpvc/?username=altafhossen-pro&color=orange"
-    alt="adam-pw" /> 
-  </p>
+<br />
 
-<br>
-Hi, I’m a Full-Stack Developer specializing in React.js, Next.js, Node.js & React Native.
-With 3+ years of experience building scalable web & mobile applications, I absolutely love working with JavaScript — it’s my superpower! ⚡😍 
-<br>
+<p>
+  <strong>Backend &amp; DevOps Engineer</strong> at <a href="https://syskeen.com"><strong>syskeen.com</strong></a>
+  &nbsp;·&nbsp;
+  <strong>Founder &amp; Architect</strong> at <a href="https://www.namexen.com"><strong>NameXen</strong></a>
+  &nbsp;·&nbsp;
+  Dhaka, Bangladesh
+</p>
 
-Also, I'm a YouTube video creator. I publish tech / programming-related content on my YouTube channel "[Altaf Technnology](https://www.youtube.com/@altaftechnology1)" to more than **1000 subscribers**.
+<!-- Clean Social & Contact Pills -->
+<p>
+  <a href="https://altaf-web.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=F97316" alt="Portfolio" />
+  </a>
+  <a href="https://www.namexen.com/" target="_blank">
+    <img src="https://img.shields.io/badge/NameXen-F97316?style=for-the-badge&logo=cloudflare&logoColor=white" alt="NameXen" />
+  </a>
+  <a href="https://www.linkedin.com/in/altafhossen" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.facebook.com/altafhossenweb/" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="mailto:altafhossen-pro@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-   <p align="left">
-      <a target="_blank" href="https://www.youtube.com/@altaftechnology1?sub_confirmation=1">
-         <img alt="youtube subscribers" title="Subscribe to my YouTube channel" src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UC-kwgB_vfZlCtI_eXijNhMw?color=%23E05D44&label=SUBSCRIBE&logo=video&logoColor=white&style=for-the-badge&labelColor=CE4630"/></a> 
-      <a href="https://www.youtube.com/@altaftechnology1">
-         <img alt="youtube views" title="YouTube views" src="https://custom-icon-badges.demolab.com/youtube/channel/views/UC-kwgB_vfZlCtI_eXijNhMw?color=%23E1AD0E&logo=eye&logoColor=white&style=for-the-badge&labelColor=C79600"/></a> 
-      <a href="https://github.com/altafhossen-pro?tab=followers">
-         <img alt="followers" title="Follow me on Github" src="https://custom-icon-badges.demolab.com/github/followers/altafhossen-pro?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/></a>
-      <a href="https://github.com/altafhossen-pro?tab=repositories&sort=stargazers">
-         <img alt="total stars" title="Total stars on GitHub" src="https://custom-icon-badges.demolab.com/github/stars/altafhossen-pro?color=55960c&style=for-the-badge&labelColor=488207&logo=star"/></a>
-   </p>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=altafhossen-pro&label=Profile%20Views&color=f97316&style=flat-square" alt="altafhossen-pro profile views" />
+  <img src="https://img.shields.io/github/followers/altafhossen-pro?label=Followers&style=flat-square&color=0ea5e9" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/altafhossen-pro?label=Total%20Stars&style=flat-square&color=10b981" alt="GitHub Stars" />
+</p>
+
+</div>
 
 ---
 
-| Business 🚀                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | Weapons 🌟                                                                                                                                                       |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 📎 [Resume/CV](https://altaf-hossen.netlify.app/altaf-cv.pdf)<br>✉ [altafhossen-pro@gmail.com](mailto:altafhossen.pro@gmail.com)<br>🎁 [altafhossen-pro](https://www.showwcase.com/altafhossen-pro)<br><br><br>[![Facebook](https://img.shields.io/badge/-Facebook-17202A?style=for-the-badge&labelColor=2980B9&logo=facebook&logoColor=61DBFB)](https://facebook.com//altaf.hossen.pro)[![Linkedin](https://img.shields.io/badge/-linkedin-17202A?style=for-the-badge&labelColor=2980B9&logo=linkedin&logoColor=61DBFB)](https://www.linkedin.com/in/altafhossen) | [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=altafhossen-pro&theme=react)](https://github.com/altafhossen-pro/github-readme-stats) |
+### About Me
 
-### ⚙ Most uses of Technology
+I'm **Md Altaf Hossen**, a **Backend & DevOps Engineer** and **Cloud & Hosting Infrastructure Architect** based in **Dhaka, Bangladesh**, building resilient backend systems, multi-OS server environments, and automated domain & hosting platforms.
 
-[![TypeScript](https://img.shields.io/badge/-TypeScript-17202A?style=for-the-badge&labelColor=2980B9&logo=javascript&logoColor=61DBFB)](https://img.shields.io/badge/-TypeScript-17202A?style=for-the-badge&labelColor=2980B9&logo=javascript&logoColor=61DBFB)
-[![React](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)
-[![Express](https://img.shields.io/badge/-express-8E44AD?style=for-the-badge&labelColor=black&logo=express&logoColor=61DBFB)](https://img.shields.io/badge/-express-8E44AD?style=for-the-badge&labelColor=black&logo=express&logoColor=61DBFB)
-[![NextJs](https://img.shields.io/badge/-NextJs-273746?style=for-the-badge&labelColor=black&logo=vercel&logoColor=EAECEE)](https://img.shields.io/badge/-NextJs-273746?style=for-the-badge&labelColor=black&logo=vercel&logoColor=EAECEE)
-[![native](https://img.shields.io/badge/-native-C0392B?style=for-the-badge&labelColor=17202A&logo=react&logoColor=61DBFB)](https://img.shields.io/badge/-native-C0392B?style=for-the-badge&labelColor=17202A&logo=react&logoColor=61DBFB)
-[![postgressql](https://img.shields.io/badge/-postgresql-16A085?style=for-the-badge&labelColor=17202A&logo=postgresql&logoColor=61DBFB)](https://img.shields.io/badge/-postgresql-16A085?style=for-the-badge&labelColor=17202A&logo=postgresql&logoColor=61DBFB)
-[![react-redux](https://img.shields.io/badge/-react_redux-9B59B6?style=for-the-badge&labelColor=17202A&logo=redux&logoColor=61DBFB)](https://img.shields.io/badge/-react_redux-9B59B6?style=for-the-badge&labelColor=17202A&logo=redux&logoColor=61DBFB)
-[![docker](https://img.shields.io/badge/-docker-2E86C1?style=for-the-badge&labelColor=17202A&logo=docker&logoColor=2E86C1)](https://img.shields.io/badge/-docker-2E86C1?style=for-the-badge&labelColor=17202A&logo=docker&logoColor=2E86C1)
+- **Currently:** Backend & DevOps Engineer at [**syskeen.com**](https://syskeen.com) · Founder & Architect at [**NameXen**](https://www.namexen.com)
+- **Systems & Infrastructure:** Multi-OS bare-metal & KVM virtualization, container orchestration, automated CI/CD pipelines, and zero-downtime production deployments
+- **Network, Edge & Automation:** Anycast DNS & BDIX/global routing, Cloudflare WAF/edge security, automated billing & provisioning engines, and real-time observability
+- **Backend & Applications:** Event-driven APIs, idempotent payment systems, distributed caching, and cross-platform `Flutter` mobile apps
+- **Focus:** High availability (99.9%+ SLA), fault-tolerant architecture, infrastructure-as-code, and end-to-end reliability
 
 ---
 
-### 🧰 Languages and Tools
+### Core Engineering Focus
 
-<img align="left" alt="JavaScript" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" />
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>Backend &amp; Distributed Systems</h4>
+      <p>Event-driven architectures, idempotent billing &amp; payment engines, async queue workers, Redis-backed caching, and high-concurrency database tuning.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>Infrastructure &amp; Platform Ops</h4>
+      <p>Multi-OS bare-metal &amp; KVM hypervisor orchestration, containerized workloads, automated CI/CD pipelines, reverse-proxy tuning, and zero-downtime rollouts.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>Network, Edge &amp; Observability</h4>
+      <p>Anycast DNS &amp; BDIX/global routing optimization, edge WAF &amp; DDoS mitigation, automated provisioning APIs, OS/kernel hardening, and live SLA telemetry.</p>
+    </td>
+  </tr>
+</table>
 
-<img align="left" alt="TypeScript" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />
-
-<img align="left" alt="NodeJS" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-
-<img align="left" alt="Python" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" />
-
-<img align="left" alt="React" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-
-<img align="left" alt="NextJs" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />
-
-<img align="left" alt="Redux" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" />
-
-<img align="left" alt="MySQL" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" />
-
-<img align="left" alt="Mongoodb" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" />
-
-<img align="left" alt="PostGresQL" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
-
-<img align="left" alt="HTML" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" />
-
-<img align="left" alt="CSS" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" />
-
-<img align="left" alt="Meterial UI" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" />
 <br />
-<br />
-<img align="left" alt="Git" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
 
-<img align="left" alt="Linux" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
+<details>
+  <summary><strong>Engineering Playbook — How I Architect &amp; Ship Production Systems</strong></summary>
+  <br />
+  <ul>
+    <li><strong>Zero-Downtime Delivery:</strong> Automated CI/CD pipelines with pre-flight test suites, atomic releases, and instant rollback paths.</li>
+    <li><strong>Multi-OS &amp; Edge Hardening:</strong> Standardized Linux &amp; Windows Server baselines, KVM isolation, Cloudflare WAF rules, and automated TLS/DNS validation.</li>
+    <li><strong>Resilient Backend Design:</strong> Idempotent billing/webhook handlers, queue-driven background jobs, Redis rate limiting, and real-time alerting.</li>
+  </ul>
+</details>
 
-<img align="left" alt="Docker" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
+---
 
-<img align="left" alt="GitHub" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
+### Tech Stack & Infrastructure
 
-<img align="left" alt="Bash" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" />
+<div align="center">
 
-<img align="left" alt="GraphQL" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain-wordmark.svg" />
+<p><strong>Backend, Full-Stack &amp; Mobile (Flutter)</strong></p>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=laravel,php,nodejs,express,ts,js,react,nextjs,vue,flutter,dart,tailwind&perline=12" alt="Backend, Full-Stack and Mobile" />
+</a>
 
-<img align="left" alt="Android" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-plain-wordmark.svg" />
+<br /><br />
 
-<img align="left" alt="Socket.io" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg" />
+<p><strong>DevOps, Linux Servers, Automation &amp; Databases</strong></p>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=linux,docker,nginx,cloudflare,mysql,postgres,mongodb,redis,git,github,bash,githubactions&perline=12" alt="DevOps, Linux and Databases" />
+</a>
 
-<img align="left" alt="TensorFlow" width="30px" style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" />
+</div>
 
-<br /> <br />
+---
 
+### Featured Live Projects
 
-<h3>Statistical Data :-</h3>
-<p><img align="center"
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=altafhossen-pro&show_icons=true&locale=en&bg_color=0d1117&text_color=ffffff&layout=compact"
-    alt="altafhossen-pro" 
-    bg_color=#808080/></p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://www.namexen.com" target="_blank">NameXen — Cloud, VPS &amp; Domain Platform</a></h4>
+      <p>Automated domain registration, BDIX NVMe VPS &amp; cPanel hosting platform with custom billing, real-time live chat, and server status monitoring.</p>
+      <code>namexen.com</code> <code>Cloud &amp; Hosting</code> <code>Automation</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://saj.bd" target="_blank">SAJ.BD — E-Commerce Platform</a></h4>
+      <p>Production e-commerce platform engineered for fast storefront performance, order management, courier integration, and reliable scaling.</p>
+      <code>saj.bd</code> <code>E-Commerce</code> <code>Production</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://kidsworldbd.com" target="_blank">Kids World BD — Online Storefront</a></h4>
+      <p>Modern full-stack e-commerce platform with decoupled frontend and backend services optimized for smooth checkout and inventory management.</p>
+      <code>kidsworldbd.com</code> <code>Full-Stack</code> <code>E-Commerce</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://syskeen.com" target="_blank">Syskeen — Backend &amp; DevOps Systems</a></h4>
+      <p>Engineering scalable backend architectures, automated deployment pipelines, and reliable multi-OS cloud infrastructure.</p>
+      <code>syskeen.com</code> <code>Backend</code> <code>DevOps</code>
+    </td>
+  </tr>
+</table>
 
-<br>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=altafhossen-pro&show_icons=true&locale=en&bg_color=0d1117&text_color=ffffff&repo=convoychat"
-    alt="altafhossen-pro" /></p>
+### GitHub Analytics
 
-<br>
+<div align="center">
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=altafhossen-pro&theme=dark&background=0d1117&date_format=M%20j%5B%2C%20Y%5D" alt="altafhossen-pro" /></p>
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=altafhossen-pro&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=f97316&icon_color=38bdf8" alt="Altaf Hossen GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=altafhossen-pro&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=f97316&langs_count=8" alt="Top Languages" />
+</p>
 
-<br> <br>
+<p>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=altafhossen-pro&theme=tokyonight&hide_border=true&background=0d1117&ring=f97316&fire=f97316&currStreakLabel=38bdf8" alt="GitHub Streak" />
+</p>
 
+<p>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=altafhossen-pro&theme=tokyonight&utcOffset=6" alt="Productive Time" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=altafhossen-pro&theme=tokyonight" alt="Repos Per Language" />
+</p>
 
-## Just a Snake 🐍 Eating away my Contributions...😭
-![snake gif](https://github.com/altafhossen-pro/altafhossen-pro/blob/output/github-contribution-grid-snake.svg)
+<p>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=altafhossen-pro&theme=tokyonight" alt="Altaf Hossen Contribution Activity Graph" />
+</p>
 
+<p>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=altafhossen-pro&theme=tokyonight" alt="Summary Stats Card" />
+</p>
 
-#
+</div>
 
-**For the support**
-[Buy Me A Coffee](https://buymeacoffee.com/altafhossen)
+---
+
+### Contribution Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/altafhossen-pro/altafhossen-pro/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/altafhossen-pro/altafhossen-pro/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/altafhossen-pro/altafhossen-pro/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
+---
+
+<div align="center">
+  <a href="https://www.buymeacoffee.com/altafhossen" target="_blank">
+    <img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=000000" alt="Buy Me A Coffee" />
+  </a>
+  <br /><br />
+  <sub>Crafted with clean code by <strong>Md Altaf Hossen</strong> · Dhaka, Bangladesh</sub>
+  <br /><br />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:f97316&height=100&section=footer" width="100%" alt="Footer Wave" />
+</div>
