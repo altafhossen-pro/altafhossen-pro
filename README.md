@@ -151,7 +151,7 @@ I'm **Md Altaf Hossen**, a **Backend & DevOps Engineer** and **Cloud & Hosting I
 </p>
 
 <p>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=altafhossen-pro&theme=tokyonight&utcOffset=6" alt="Productive Time" />
+  
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=altafhossen-pro&theme=tokyonight" alt="Repos Per Language" />
 </p>
 
