@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Custom Branded SVG Header Banner -->
-<img src="./assets/header.svg" width="100%" alt="Md Altaf Hossen — Backend & DevOps Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:f97316&height=200&section=header&text=Md%20Altaf%20Hossen&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Backend%20%26amp%3B%20DevOps%20Engineer&descSize=18&descAlignY=62&descColor=cbd5e1" width="100%" alt="Md Altaf Hossen — Backend & DevOps Engineer" />
 
 <br />
 
